@@ -43,9 +43,12 @@ struct in6_addr{
 
 struct sockaddr_storage{
     sa_family_t ss_family;
+
+    // all this is padding , implementation specific;
     char __ss_pad1[_SS_PAD1SIZE];
     int64_t __ss_align;
     char __ss_pad2[_SS_PAD2SIZE];
 };
+
 
 
